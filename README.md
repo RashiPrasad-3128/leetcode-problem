@@ -45,12 +45,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/RashiPrasad-3128/leetcode-problem/tree/master/0735-asteroid-collision) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/RashiPrasad-3128/leetcode-problem/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/RashiPrasad-3128/leetcode-problem/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/RashiPrasad-3128/leetcode-problem/tree/master/0067-add-binary) |
 | [0735-asteroid-collision](https://github.com/RashiPrasad-3128/leetcode-problem/tree/master/0735-asteroid-collision) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/RashiPrasad-3128/leetcode-problem/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## String
 |  |
 | ------- |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/RashiPrasad-3128/leetcode-problem/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/RashiPrasad-3128/leetcode-problem/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/RashiPrasad-3128/leetcode-problem/tree/master/0067-add-binary) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/RashiPrasad-3128/leetcode-problem/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/RashiPrasad-3128/leetcode-problem/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
